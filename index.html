@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saravie · Páginas web hechas a mano</title>
+<meta name="description" content="Creo páginas web a mano, a tu gusto, sin límites y sin aburrimiento.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div id="glow"></div>
+
+<nav>
+  <a href="#inicio" class="logo">Saravie<span>.</span></a>
+  <div class="links">
+    <a href="#servicios">Servicios</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#contacto" class="btn mini">Contáctame</a>
+  </div>
+</nav>
+
+<header id="inicio" class="hero">
+  <div class="hero-text">
+    <p class="tag">Creador de páginas web</p>
+    <h1>Creo páginas web <span class="typed-wrap"><span id="typed"></span><i class="cursor"></i></span></h1>
+    <p class="lead">Cada página la hago a mano, con creatividad, sin plantillas y pensando en lo que tú quieres. Si lo puedes imaginar, lo podemos construir.</p>
+    <div class="cta">
+      <a href="#contacto" class="btn">Quiero mi página</a>
+      <a href="#servicios" class="btn ghost">Ver qué hago</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="ring"><img src="foto.jpg" alt="Saravie, creador de esta página"></div>
+    <span class="chip c1">HTML</span><span class="chip c2">CSS</span><span class="chip c3">JavaScript</span>
+  </div>
+</header>
+
+<div class="marquee"><div class="track">
+  <span>Creatividad</span><span>Animaciones</span><span>A tu medida</span><span>Sin plantillas</span><span>Sin aburrimiento</span><span>Hecho a mano</span>
+  <span>Creatividad</span><span>Animaciones</span><span>A tu medida</span><span>Sin plantillas</span><span>Sin aburrimiento</span><span>Hecho a mano</span>
+</div></div>
+
+<section id="servicios">
+  <h2 class="reveal">¿Qué puedo crear para ti?</h2>
+  <div class="grid">
+    <article class="card reveal"><b>01</b><h3>Páginas de presentación</h3><p>Tu marca, tu negocio o tu proyecto con una página que se recuerda.</p></article>
+    <article class="card reveal"><b>02</b><h3>Portafolios creativos</h3><p>Muestra tu trabajo con animaciones y un estilo que sea solo tuyo.</p></article>
+    <article class="card reveal"><b>03</b><h3>Páginas para eventos</h3><p>Invitaciones, lanzamientos o regalos digitales con mucha personalidad.</p></article>
+    <article class="card reveal"><b>04</b><h3>Ideas locas</h3><p>¿Algo que nunca has visto? Perfecto. Esa es mi parte favorita.</p></article>
+  </div>
+</section>
+
+<section id="proceso">
+  <h2 class="reveal">Así trabajamos</h2>
+  <ol class="steps">
+    <li class="reveal"><span>1</span><div><h3>Me cuentas tu idea</h3><p>Tus gustos, colores y lo que quieres lograr.</p></div></li>
+    <li class="reveal"><span>2</span><div><h3>La construyo a mano</h3><p>Código propio, sin plantillas, con animaciones a medida.</p></div></li>
+    <li class="reveal"><span>3</span><div><h3>La publicamos</h3><p>Ajustamos detalles y tu página queda en línea.</p></div></li>
+  </ol>
+</section>
+
+<section id="contacto">
+  <h2 class="reveal">Hablemos de tu página</h2>
+  <p class="sub reveal">Cuéntame qué tienes en mente y te respondo lo antes posible.</p>
+  <div class="form reveal">
+    <input id="nombre" placeholder="Tu nombre" autocomplete="name">
+    <select id="tipo">
+      <option>Página de presentación</option>
+      <option>Portafolio creativo</option>
+      <option>Página para un evento</option>
+      <option>Otra idea</option>
+    </select>
+    <textarea id="mensaje" rows="4" placeholder="Cuéntame tu idea…"></textarea>
+    <div class="cta">
+      <button class="btn" id="wa" type="button">Enviar por WhatsApp</button>
+      <button class="btn ghost" id="mail" type="button">Enviar por correo</button>
+    </div>
+    <p class="insta"><a id="ig" target="_blank" rel="noopener">Escríbeme por Instagram</a></p>
+  </div>
+</section>
+
+<footer>© <span id="year"></span> Saravie · Hecho a mano con HTML, CSS y JavaScript</footer>
+<script src="script.js"></script>
+</body>
+</html>
